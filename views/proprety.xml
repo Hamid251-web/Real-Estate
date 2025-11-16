@@ -1,0 +1,16 @@
+<odoo>
+
+<record id ="property_action"  model="ir.actions.act_window">
+<field name="name">property_action</field>
+<field name="res_model">property.property</field>
+
+</record>
+
+
+<menuitem
+id="property_item_menu"
+name="Property"
+parent="property_root_menu"
+action="property_action"
+/>
+</odoo>
